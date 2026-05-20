@@ -80,15 +80,6 @@ python main.py
   - Physics Simulation
   - Data Analysis
 
----
-
-## 👥 Team Members
-
-- Adeena Tariq
-- Amna Asim
-- Momina Bilal
-
----
 
 ## 🔮 Future Improvements
 
